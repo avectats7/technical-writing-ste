@@ -1,0 +1,18 @@
+# macOS
+.DS_Store
+
+# Eval / development artifacts (kept out of the published skill)
+*-workspace/
+iteration-*/
+review.html
+benchmark.json
+benchmark.md
+feedback.json
+timing.json
+
+# Packaged skill bundles
+*.skill
+
+# Local scratch
+scratchpad/
+*.tmp

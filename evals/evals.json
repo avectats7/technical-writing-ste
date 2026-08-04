@@ -1,0 +1,29 @@
+{
+  "skill_name": "technical-writing-ste",
+  "evals": [
+    {
+      "id": 0,
+      "name": "rewrite-error-message",
+      "prompt": "Can you clean up this error message so it's clearer? 'An unexpected error may have been encountered during the synchronization process, potentially as a result of the remote host having become unreachable, and it is recommended that the operation be retried at a later time.'",
+      "expected_output": "A before/after table (rewrite mode) naming the violated rules, then a short clean version. Result should be short, active-voice, simple-tense sentences that say what happened and what to do, without dropping the retry guidance.",
+      "files": [],
+      "assertions": []
+    },
+    {
+      "id": 1,
+      "name": "author-deprecation-email",
+      "prompt": "Write an email to my eng team letting them know we're turning off the legacy /v1/search endpoint on March 15 and everyone needs to migrate to /v2/search before then. It should be clear and easy for non-native English speakers to read.",
+      "expected_output": "Author mode: a finished email (greeting + closing kept) with the required action stated up front, the hard date, short active single-instruction sentences, and no before/after table.",
+      "files": [],
+      "assertions": []
+    },
+    {
+      "id": 2,
+      "name": "author-howto-rotate-key",
+      "prompt": "Draft a short how-to for our docs: how to rotate an API key in our dashboard. The steps are: go to Settings, open API Keys, click the key, click Rotate, confirm, then update the key in your environment variables.",
+      "expected_output": "Author mode: a numbered procedure, one imperative action per step, in order, with a success signal, and no before/after table.",
+      "files": [],
+      "assertions": []
+    }
+  ]
+}
