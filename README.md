@@ -6,6 +6,27 @@ The skill applies a controlled-language discipline: one meaning for each word, a
 
 > **Not affiliated with ASD.** This skill is an independent, unofficial tool. It does not copy the ASD-STE100 specification or its dictionary. See [`NOTICE`](NOTICE).
 
+## What makes it different
+
+"Write this in plain English" makes text shorter, and a shorter sentence can still have two readings. A rewrite that looks simpler can quietly drop the condition that mattered. This skill uses a real standard, ASD-STE100 Issue 9, and puts precision ahead of brevity: if a shorter sentence loses a condition, a number or an exception, it keeps the longer one and tells you why.
+
+| | technical-writing-ste | [asd-ste100-skill](https://github.com/danyuchn/asd-ste100-skill) | "Plain English" prompt | Readability apps |
+|---|---|---|---|---|
+| Written for | Human readers | AI agents reading agent output | Anyone | Anyone |
+| Writes new text from a goal (author mode) | Yes | No, rewrites only | Yes | No |
+| Guidance for each format: procedures, API reference, emails, release notes, error messages | Yes, five formats | Two modes by content type | No | No |
+| Names the STE rule behind each change | Yes | Yes | No | No |
+| Keeps every fact, condition and number, and flags trade-offs | Yes | Yes | No | No |
+| WARNING, CAUTION and NOTE as Issue 9 defines them | Yes | Not covered | No | No |
+| Keeps the greeting and closing in emails | Yes | Not covered | Varies | No |
+| Deterministic linter | No | Yes | No | Yes |
+
+**It is written for people under pressure.** The developer reading your API docs during an outage. The colleague acting on your incident email in their second language. The user staring at an error message. Each format gets its own rules: one action per step in a procedure, one meaning per row in an API table, the action at the top of an email.
+
+**It knows where it does not belong.** Ask it to punch up a landing page and it says no. STE is literal on purpose, and flattening persuasive copy would ruin it.
+
+If your reader is another agent and you want a linter in CI, [asd-ste100-skill](https://github.com/danyuchn/asd-ste100-skill) is the better fit. This skill started from it.
+
 ## Two modes
 
 - **Rewrite mode:** you give it existing text. It returns a before/after table that names the rule for each change, then a clean version.
