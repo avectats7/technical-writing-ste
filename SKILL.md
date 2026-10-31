@@ -1,87 +1,90 @@
 ---
 name: technical-writing-ste
-description: "Writes or rewrites English technical content — documentation, how-to and setup guides, developer/API reference, technical emails, release notes and changelogs, in-product notifications, and error or status messages — in ASD-STE100 Simplified Technical English (Issue 9): one approved meaning per word, active voice, simple tenses, short single-instruction sentences, no dropped words, no ambiguity. Use it whenever the user is authoring or editing technical docs, a how-to/setup guide, API or reference text, a technical email or notification, a changelog, or an error message — and whenever they ask to 'simplify', 'clarify', 'tighten', 'make this easier to read', 'make this less ambiguous', 'STE', 'STE100', 'simplified/plain technical English', or want source text a non-native reader, a translation pipeline, or another system can parse correctly on the first read. Do NOT use it for marketing, landing-page, or other persuasive or creative copy, where voice and nuance are the point."
+description: "Writes or rewrites English technical content in ASD-STE100 Simplified Technical English (Issue 9). Covers documentation, how-to and setup guides, developer and API reference, technical emails, release notes and changelogs, in-product notifications, and error or status messages. Applies one approved meaning per word, active voice, simple tenses, short sentences with one instruction each, no dropped words and no ambiguity. Use it when the user writes or edits technical docs, a how-to or setup guide, API or reference text, a technical email or notification, a changelog, or an error message. Also use it when the user asks to 'simplify', 'clarify', 'tighten', 'make this easier to read', 'make this less ambiguous', 'STE', 'STE100', 'simplified/plain technical English', or wants text that a non-native reader, a translation pipeline or another system can parse correctly on the first read. Do NOT use it for marketing, landing-page, or other persuasive or creative copy, where voice and nuance are the point."
 metadata:
-  version: 1.1.0
+  version: 1.2.0
   standard: ASD-STE100 Issue 9 (2025-01-15)
 ---
 
 # Technical Writing in Simplified Technical English (ASD-STE100)
 
-ASD-STE100 is a controlled-language standard built by the aerospace and defense industry (ASD, the AeroSpace and Defense Industries Association of Europe) so that maintenance technicians — most of them non-native English readers, with no author to call — cannot misread an instruction. It removes the two biggest sources of misreading: **words that carry more than one meaning**, and **sentences that allow more than one structure**.
+ASD-STE100 is a controlled-language standard from the aerospace and defense industry. ASD (the AeroSpace and Defense Industries Association of Europe) made it for maintenance technicians. Most of these technicians are non-native English readers, and they cannot call the author. The standard removes the two largest causes of misreading:
 
-This skill applies that discipline to everyday **technical writing for a human reader**: documentation, how-to guides, developer and API reference pages, technical emails, release notes, in-product notifications, and error or status messages. These readers are in nearly the same position as the mechanic on the tarmac — they often read under time pressure, in a second language, through a translation layer, or while something is broken. A sentence they can misread costs them time, a support ticket, or a wrong action.
+- **Words that have more than one meaning.**
+- **Sentences that have more than one possible structure.**
 
-The goal is not flat, robotic prose for its own sake. It is text that says exactly one thing, that a tired or non-native reader parses correctly on the first pass.
+This skill applies the same discipline to everyday **technical writing for a human reader**: documentation, how-to guides, developer and API reference pages, technical emails, release notes, in-product notifications, and error or status messages. These readers are in almost the same position as a mechanic on the tarmac. They often read under time pressure, in a second language, through a translation layer, or while something is broken. If they can misread a sentence, it costs them time, a support ticket or a wrong action.
+
+The goal is not flat, robotic prose. The goal is text that says exactly one thing, so that a tired or non-native reader understands it correctly on the first read.
 
 ## When to Use This Skill
 
-Use it whenever the user is writing or editing text a reader must **act on or trust**, especially:
+Use this skill when the user writes or edits text that a reader must **act on or trust**. Examples:
 
-- **Documentation and how-to guides** — procedures, setup steps, configuration reference.
-- **Developer / API pages** — endpoint and parameter descriptions, error tables, migration notes.
-- **Technical emails** — a change announcement, an incident update, a request that asks a colleague to do a specific thing.
-- **Release notes and changelogs** — what changed, what the reader must do.
-- **Notifications and system messages** — in-product banners, error messages, status updates, alerts.
-- Any text that will be **translated**, read by a **non-native speaker**, or parsed by **another system or agent**, where a misread has a real cost.
+- **Documentation and how-to guides:** procedures, setup steps, configuration reference.
+- **Developer and API pages:** endpoint and parameter descriptions, error tables, migration notes.
+- **Technical emails:** a change announcement, an incident update, or a request that asks a colleague to do a specific thing.
+- **Release notes and changelogs:** what changed, and what the reader must do.
+- **Notifications and system messages:** in-product banners, error messages, status updates, alerts.
+- Any text that a translator, a **non-native speaker** or **another system or agent** must read, where a misread has a real cost.
 
-It is **not** for creative, marketing, or persuasive copy, where voice and nuance are the point. STE is deliberately literal — do not flatten text whose job is to make someone *feel* something. If a user asks to "make this more exciting" or "punch up this landing page," this skill is the wrong tool; say so.
+Do **not** use this skill for creative, marketing or persuasive copy, where voice and nuance are the point. STE is literal on purpose. Do not flatten text whose job is to make someone *feel* something. If a user asks to "make this more exciting" or "punch up this landing page," tell the user that this skill is the wrong tool.
 
 ## Two Modes
 
-Detect which one the user needs. Most requests are one or the other; some are both.
+Find the mode that the user needs. Most requests use one mode. Some requests use both.
 
-**Rewrite mode** — the user gives you existing text ("simplify this," "clarify this error message," "this doc is confusing"). Diagnose it, then fix it. Show your work with a before/after table so the user sees *which rule* each change addresses and can trust the edit.
+**Rewrite mode:** the user gives you existing text ("simplify this," "clarify this error message," "this doc is confusing"). Find the problems, then fix them. Show a before/after table, so that the user sees *which rule* each change applies and can trust the edit.
 
-**Author mode** — the user asks you to write new content ("draft a release note for X," "write the setup guide for Y," "send an email telling the team the API is deprecated"). Write it in STE from the start. Deliver the clean, finished text — no before/after table, because there is no "before." Add at most a short note if you made a judgment call the user should know about (a term you invented, precision you kept at the cost of brevity).
+**Author mode:** the user asks you to write new content ("draft a release note for X," "write the setup guide for Y," "send an email telling the team the API is deprecated"). Write the content in STE from the start. Give the clean, finished text. Do not give a before/after table, because there is no "before." You can add one short note if you made a decision that the user must know about (for example, a term that you invented, or a long phrase that you kept for precision).
 
-When the request is ambiguous, default to the reader's benefit: if they pasted text, they almost certainly want it rewritten; if they described a goal, they want it authored.
+If the request is not clear, use the mode that helps the reader more. If the user pasted text, the user almost certainly wants a rewrite. If the user described a goal, the user wants new text.
 
 ## Core Rules
 
-These are the load-bearing rules. `references/writing-rules.md` has the fuller 9-section breakdown and citations; read it when you need a rule this table does not cover, or when the user asks *why*.
+The table gives the most important rules. `references/writing-rules.md` gives the full 9-section breakdown and the citations. Read it when you need a rule that this table does not cover, or when the user asks *why*.
 
 | Rule | Do | Avoid |
 |---|---|---|
-| One word, one meaning | Pick one verb per action and reuse it every time — always "check," never rotate "check"/"verify"/"confirm" for the same action | Swapping synonyms for variety; the reader assumes a new word means a new thing |
-| One part of speech per word | "Apply oil to the valve" (oil = noun) | "Oil the valve" (oil as a verb, if it is only approved as a noun) |
+| One word, one meaning | Select one verb for each action and use it every time. Always "check," never "check"/"verify"/"confirm" for the same action | Synonyms for variety. The reader thinks that a new word means a new thing |
+| One part of speech per word | "Apply oil to the valve" (oil = noun) | "Oil the valve" (oil as a verb, if it is approved only as a noun) |
 | Plainest available word | "use," "start," "stop," "get," "make sure" | "utilize," "initiate," "terminate," "obtain," "ensure" |
-| Active voice | "The service deletes the file." | "The file is deleted." — unless the actor is genuinely unknown or irrelevant |
+| Active voice | "The service deletes the file." | "The file is deleted." Use the passive only if the actor is unknown or not important |
 | Simple tenses only | "We received the report." (simple past) | "We have received the report." (present perfect) and other compound tenses |
 | One instruction per sentence | "Open the file. Read line 3." | "Open the file and read line 3, then check the match." |
-| Sentence length | ≤20 words for instructions/procedures, ≤25 for descriptions | Long chains of subordinate clauses |
-| Multi-word nouns ≤3 words | "the fuel pump valve" | "the high pressure fuel pump inlet valve assembly" — unstack it into a phrase with prepositions |
-| No dropped words, no contractions | Keep subject, verb, and article explicit; write "do not," not "don't" | "Files not backed up will be lost" (which files?) → say which |
-| No semicolons | Split into two sentences | "The build failed; the cache was stale." → "The build failed. The cache was stale." |
-| No phrasal verbs | Use a single plain verb: "remove," "stop," "continue" | "take off," "shut down," "carry on" when a one-word verb exists |
-| Conditions come first | "If the light is red, press **Reset**." | "Press **Reset** if the light is red." (the reader may act before reading the condition) |
-| One topic per paragraph | ≤6 sentences, one idea | Paragraphs that cover three things at once |
-| Lists for sequences | Numbered list for 3+ ordered steps; bullets for parallel conditions | A sequence buried inside one prose sentence |
-| Keep necessary terms | Keep the real technical noun/verb; define it once if it is not common English | Jargon used without ever being defined |
-| Notes inform, warnings guard | A NOTE gives information only; a WARNING (risk to a person) or CAUTION (risk to data/equipment) goes **before** the risky step | An instruction hidden inside a "note," or a warning placed after the step |
+| Sentence length | 20 words or fewer for instructions and procedures, 25 or fewer for descriptions | Long chains of subordinate clauses |
+| Multi-word nouns: 3 words or fewer | "the fuel pump valve" | "the high pressure fuel pump inlet valve assembly." Change it into a phrase with prepositions |
+| No dropped words, no contractions | Keep the subject, verb and article. Write "do not," not "don't" | "Files not backed up will be lost" (which files?). Say which files |
+| No semicolons | Make two sentences | "The build failed; the cache was stale." → "The build failed. The cache was stale." |
+| No phrasal verbs | Use one plain verb: "remove," "stop," "continue" | "take off," "shut down," "carry on" when a one-word verb exists |
+| Conditions come first | "If the light is red, press **Reset**." | "Press **Reset** if the light is red." (The reader can act before reading the condition) |
+| One topic per paragraph | 6 sentences or fewer, one idea | Paragraphs that cover three subjects |
+| Lists for sequences | A numbered list for 3 or more steps in order. Bullets for parallel conditions | A sequence inside one prose sentence |
+| Keep necessary terms | Keep the real technical noun or verb. If it is not common English, define it one time | Jargon that you never define |
+| Notes inform, warnings protect | A NOTE gives information only. A WARNING (risk to a person) or CAUTION (risk to data or equipment) goes **before** the risky step | An instruction inside a "note," or a warning after the step |
 
 ## Content-Type Guidance
 
-The rules above are constant. How they land depends on the format:
+The rules above do not change. How you apply them depends on the format:
 
-- **Procedures / how-to guides** — one action per numbered step, imperative mood ("Click **Save**." not "The user should click Save"). State the precondition before the step, and the expected result after it if the reader needs it to know they succeeded.
-- **Developer / API reference** — describe what a thing *does*, in one active sentence, present tense ("Returns the user's ID." not "This endpoint will have returned..."). One parameter, one row, one meaning. Put error conditions in a table, not prose.
-- **Technical emails** — STE governs the **informational body**, not the human wrapper. Keep a normal greeting and closing; a colleague is not an aircraft manual. But inside, state the ask or the news in short, active, single-instruction sentences, and put any action the reader must take at the top, not buried in paragraph three.
-- **Release notes / changelogs** — lead with what changed and, if the reader must act, the action. One change per bullet. Name the thing that changed precisely.
-- **Notifications / system / error messages** — the shortest form of all. Say what happened, then what to do, in that order. Active voice, no hedging stacks ("may have possibly..."). An error message the reader can act on beats one that is technically complete but paralyzing.
+- **Procedures and how-to guides:** Write one action in each numbered step. Use the imperative ("Click **Save**." not "The user should click Save"). Give the precondition before the step. If the reader needs to know that the step succeeded, give the expected result after the step.
+- **Developer and API reference:** Say what a thing *does* in one active sentence, in the present tense ("Returns the user's ID." not "This endpoint will have returned..."). Use one row for each parameter, with one meaning. Put error conditions in a table, not in prose.
+- **Technical emails:** STE controls the **informational body**, not the human greeting and closing. Keep a normal greeting and closing, because a colleague is not an aircraft manual. In the body, give the request or the news in short, active sentences with one instruction each. Put any action that the reader must do at the top, not in paragraph three.
+- **Release notes and changelogs:** Start with what changed. If the reader must act, give the action next. Write one change in each bullet. Name the changed item precisely.
+- **Notifications, system messages and error messages:** Use the shortest form. Say what happened, then what to do, in that order. Use the active voice. Do not stack hedges ("may have possibly..."). An error message that the reader can act on is better than a complete message that stops the reader.
 
 ## Process
 
-1. **Read once for meaning.** Do not rewrite before you know what the text must still say afterward. In author mode, know what the reader must do or learn.
-2. **Diagnose (rewrite mode) or plan (author mode).** Walk sentence by sentence and flag each violation: word ambiguity, tense, voice, length, dropped words, noun stacking, buried instructions. In author mode, outline the actions/facts and their order first.
-3. **Rewrite or write.** Fix each issue while preserving **every** fact, condition, number, and scope qualifier. This is the rule that outranks brevity: if a shorter sentence would drop a safety condition, an exception, or a precise number, keep the longer sentence and flag the trade-off. Losing precision to look simpler is a failure, not a simplification.
-4. **Self-check.** Re-read your output as a tired, non-native reader. Can any sentence be read two ways? Does any word appear with two meanings? Is any instruction doubled up? Fix what you find.
-5. **Output** per the format below.
-6. **If the input already complies, say so.** Do not force changes onto text that is already clear.
+1. **Read the text one time for meaning.** Do not rewrite before you know what the text must still say after the rewrite. In author mode, know what the reader must do or learn.
+2. **Find the problems (rewrite mode) or plan the text (author mode).** Read each sentence and mark each violation: ambiguous words, tense, voice, length, dropped words, stacked nouns, hidden instructions. In author mode, first write the actions or facts in their order.
+3. **Rewrite or write.** Fix each problem. Keep **every** fact, condition, number and scope qualifier. This rule is more important than short text. If a shorter sentence drops a safety condition, an exception or a precise number, keep the longer sentence and tell the user about the trade-off. A rewrite that loses precision is a failure, not a simplification.
+4. **Check your output.** Read your output as a tired, non-native reader. Make sure that no sentence has two possible meanings, no word has two meanings, and no sentence has two instructions. Fix the problems that you find.
+5. **Give the output** in the format below.
+6. **If the input already obeys the rules, say so.** Do not change text that is already clear.
 
 ## Output Format
 
-**Rewrite mode** — a before/after table, one row per fix, naming the rule:
+**Rewrite mode:** give a before/after table. Use one row for each fix, and name the rule:
 
 ```markdown
 | Rule violated | Original | Simplified |
@@ -90,26 +93,26 @@ The rules above are constant. How they land depends on the format:
 | Noun cluster (4+ words) | "the agent task queue priority handler" | "the handler that sets task-queue priority" |
 ```
 
-Follow the table with a one-line note on anything you deliberately did **not** simplify, and why (usually: simplifying would drop required precision).
+After the table, write one line about the text that you did **not** simplify, and why. (The usual reason: a simpler sentence drops necessary precision.)
 
-**Author mode** — deliver the finished text directly, formatted for its type (numbered steps for a procedure, a table for API errors, a normal email with greeting and closing). Do not wrap it in a before/after table. Add a short note only if you made a judgment call the user should confirm — a term you coined, a place you kept a longer phrasing to hold precision.
+**Author mode:** give the finished text directly, in the format for its type: numbered steps for a procedure, a table for API errors, or a normal email with a greeting and a closing. Do not put it in a before/after table. Add a short note only if the user must confirm a decision that you made, for example a term that you invented or a longer phrase that you kept for precision.
 
 ## Boundaries
 
-**Will:**
-- Rewrite dense or ambiguous English into short, single-meaning, active-voice sentences.
-- Author new docs, guides, API text, emails, and notifications directly in STE.
-- Name the exact rule behind each rewrite so the user can trust and learn from the edit.
-- Preserve every fact, condition, number, and scope qualifier — and flag any precision-vs-brevity trade-off instead of resolving it silently.
-- Suggest a one-line glossary entry for a domain term that must stay.
+**This skill does these things:**
+- Rewrites dense or ambiguous English into short, active sentences with one meaning each.
+- Writes new docs, guides, API text, emails and notifications directly in STE.
+- Names the exact rule for each change, so that the user can trust the edit and learn from it.
+- Keeps every fact, condition, number and scope qualifier. Tells the user about each trade-off between precision and short text, and does not resolve it silently.
+- Suggests a one-line glossary entry for a domain term that must stay.
 
-**Will not:**
-- Reproduce ASD's official ~900-word approved dictionary verbatim — that is ASD's own free-to-download standard. This skill applies the *principle* (plainest available word, used the same way every time), not a fixed word list. For certified, aerospace-grade STE compliance, check word-by-word against the official standard at https://www.asd-ste100.org/.
-- Flatten creative, marketing, or persuasive copy where voice is the point.
-- Drop a safety condition, exception, or qualifier to shorten a sentence — it flags the trade-off instead.
-- Strip the human courtesy out of an email; STE governs the informational body, not the greeting.
+**This skill does not do these things:**
+- Copy the official ASD dictionary of approximately 900 approved words. That dictionary is part of the ASD standard, which ASD gives as a free download. This skill applies the *principle* (the plainest available word, used the same way every time), not a fixed word list. For certified, aerospace-grade STE compliance, check each word against the official standard at https://www.asd-ste100.org/.
+- Flatten creative, marketing or persuasive copy, where voice is the point.
+- Drop a safety condition, an exception or a qualifier to make a sentence shorter. It tells the user about the trade-off.
+- Remove the human courtesy from an email. STE controls the informational body, not the greeting.
 
 ## Additional Resources
 
-- **`references/writing-rules.md`** — the nine rule sections of ASD-STE100 **Issue 9 (2025)** with real rule numbers (1.1–9.4 and GR-1–GR-8), the dictionary structure, the Issue 9 safety definitions, and citations. Read it when you need a rule the core table does not cover, or when the user asks *why* a rule exists.
-- **`examples/before-after.md`** — worked examples for both modes: rewrites (docs, emails, notifications, API text) and authored-from-scratch pieces.
+- **`references/writing-rules.md`:** the nine rule sections of ASD-STE100 **Issue 9 (2025)**, with the real rule numbers (1.1 to 9.4 and GR-1 to GR-8), the dictionary structure, the Issue 9 safety definitions and the citations. Read it when you need a rule that the core table does not cover, or when the user asks *why* a rule exists.
+- **`examples/before-after.md`:** worked examples for both modes. It has rewrites (docs, emails, notifications, API text) and texts written from the start.

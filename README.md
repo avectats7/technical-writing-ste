@@ -1,23 +1,23 @@
 # technical-writing-ste
 
-A Claude skill that **writes and rewrites English technical content** — documentation, how-to and setup guides, developer/API reference, technical emails, release notes and changelogs, in-product notifications, and error or status messages — in the spirit of **ASD-STE100 Simplified Technical English (Issue 9)**.
+A Claude skill that **writes and rewrites English technical content** in the style of **ASD-STE100 Simplified Technical English (Issue 9)**. It covers documentation, how-to and setup guides, developer and API reference, technical emails, release notes and changelogs, in-product notifications, and error or status messages.
 
-The idea: apply a controlled-language discipline — one meaning per word, active voice, simple tenses, short single-instruction sentences, no dropped words — so that a tired reader, a non-native speaker, a translation pipeline, or another system can parse your text correctly on the first read.
+The skill applies a controlled-language discipline: one meaning for each word, active voice, simple tenses, short sentences with one instruction each, and no dropped words. With this discipline, a tired reader, a non-native speaker, a translation pipeline or another system can understand your text correctly on the first read.
 
-> **Not affiliated with ASD.** This is an independent, unofficial tool. It does not reproduce the ASD-STE100 specification or its dictionary. See [`NOTICE`](NOTICE).
+> **Not affiliated with ASD.** This skill is an independent, unofficial tool. It does not copy the ASD-STE100 specification or its dictionary. See [`NOTICE`](NOTICE).
 
 ## Two modes
 
-- **Rewrite mode** — give it existing text; it returns a before/after table naming the rule behind each change, then a clean version.
-- **Author mode** — describe a goal; it writes finished text in the target style (numbered steps for a procedure, a normal email with greeting and closing, a short error message), with no comparison table.
+- **Rewrite mode:** you give it existing text. It returns a before/after table that names the rule for each change, then a clean version.
+- **Author mode:** you describe a goal. It writes finished text in the target style, with no comparison table. For example: numbered steps for a procedure, a normal email with a greeting and a closing, or a short error message.
 
-The skill picks the mode from your request and formats the output to fit the content type.
+The skill selects the mode from your request. It formats the output for the content type.
 
-## What's inside
+## What is inside
 
 ```
 technical-writing-ste/
-├── SKILL.md                     # the skill: modes, core rules, per-format guidance, process
+├── SKILL.md                     # the skill: modes, core rules, guidance for each format, process
 ├── references/
 │   └── writing-rules.md         # the nine ASD-STE100 Issue 9 rule sections (paraphrased) + sources
 ├── examples/
@@ -28,7 +28,7 @@ technical-writing-ste/
 
 ## Install
 
-Clone into your Claude skills directory:
+Clone the repository into your Claude skills directory:
 
 ```bash
 git clone https://github.com/avectats7/technical-writing-ste ~/.claude/skills/technical-writing-ste
@@ -36,7 +36,7 @@ git clone https://github.com/avectats7/technical-writing-ste ~/.claude/skills/te
 
 ## Use
 
-Trigger it by asking to write or clean up technical text, for example:
+To start the skill, ask Claude to write or clean up technical text. Examples:
 
 - "Rewrite this error message so it's less ambiguous: …"
 - "Draft a release note: we're deprecating the v1 API, removed on Dec 1."
@@ -45,20 +45,20 @@ Trigger it by asking to write or clean up technical text, for example:
 
 ## Scope
 
-Built for: docs, guides, API/reference text, technical emails, changelogs, notifications, and error/status messages — anything a human or a machine must parse without a human to ask.
+Use it for docs, guides, API and reference text, technical emails, changelogs, notifications, and error or status messages. These are texts that a person or a machine must understand with no author to ask.
 
-**Not** for marketing, landing-page, or other persuasive/creative copy — the style is deliberately flat and literal, which is the wrong tool where voice and nuance are the point.
+Do **not** use it for marketing, landing-page, or other persuasive or creative copy. The style is flat and literal on purpose. That makes it the wrong tool when voice and nuance are the point.
 
 ## Copyright and attribution
 
 ASD-STE100® and Simplified Technical English are the property of ASD. This
-project describes the standard's rule *categories* in its own words and cites
-section/rule numbers as facts; it does not reproduce the specification text or
-the dictionary. The official standard is a free download from
-[asd-ste100.org](https://www.asd-ste100.org/) — use it as the source of truth
-for certified compliance.
+project describes the rule *categories* of the standard in its own words. It
+gives section and rule numbers as facts. It does not copy the specification
+text or the dictionary. The official standard is a free download from
+[asd-ste100.org](https://www.asd-ste100.org/). Use the official standard as
+the source of truth for certified compliance.
 
-Design initially derived from [danyuchn/asd-ste100-skill](https://github.com/danyuchn/asd-ste100-skill) (MIT), then substantially expanded. Full details in [`NOTICE`](NOTICE).
+The first design came from [danyuchn/asd-ste100-skill](https://github.com/danyuchn/asd-ste100-skill) (MIT). This project then expanded it a lot. See [`NOTICE`](NOTICE) for the full details.
 
 ## License
 
