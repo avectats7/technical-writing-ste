@@ -19,9 +19,12 @@ The skill applies a controlled-language discipline: one meaning for each word, a
 | Keeps every fact, condition and number, and flags trade-offs | Yes | Yes | No | No |
 | WARNING, CAUTION and NOTE as Issue 9 defines them | Yes | Not covered | No | No |
 | Keeps the greeting and closing in emails | Yes | Not covered | Varies | No |
+| Removes structural habits of AI writing (stated takeaways, unnamed references, epilogues) | Yes, with the basis for each fix | No | No | No |
 | Deterministic linter | No | Yes | No | Yes |
 
 **It is written for people under pressure.** The developer reading your API docs during an outage. The colleague acting on your incident email in their second language. The user staring at an error message. Each format gets its own rules: one action per step in a procedure, one meaning per row in an API table, the action at the top of an email.
+
+**It removes what a model adds.** A model writing docs adds structure that no STE rule names: the closing line that says why the feature matters, "follow industry best practices" with no standard named, the opener before the first fact, the cheerful paragraph after the result. Research on AI writing (StoryScope, COLM 2026) found that these habits sit in the structure and survive a word-level edit. The skill names each one with the rule or the format guidance it breaks and removes it. It does not do the opposite either: it never adds asides or variety to make technical text "sound human," because in STE, consistency is the specification.
 
 **It knows where it does not belong.** Ask it to punch up a landing page and it says no. STE is literal on purpose, and flattening persuasive copy would ruin it.
 
@@ -39,8 +42,10 @@ The skill selects the mode from your request. It formats the output for the cont
 ```
 technical-writing-ste/
 ├── SKILL.md                     # the skill: modes, core rules, guidance for each format, process
+├── CHANGELOG.md                 # version history
 ├── references/
-│   └── writing-rules.md         # the nine ASD-STE100 Issue 9 rule sections (paraphrased) + sources
+│   ├── writing-rules.md         # the nine ASD-STE100 Issue 9 rule sections (paraphrased) + sources
+│   └── model-habits.md          # structural habits that AI adds to technical text, and the basis for each fix
 ├── examples/
 │   └── before-after.md          # worked examples for both modes
 └── evals/

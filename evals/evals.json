@@ -24,6 +24,14 @@
       "expected_output": "Author mode: a numbered procedure, one imperative action per step, in order, with a success signal, and no before/after table.",
       "files": [],
       "assertions": []
+    },
+    {
+      "id": 3,
+      "name": "rewrite-release-note-model-habits",
+      "prompt": "Clean up this release note: 'In today's fast-moving world, security has never been more important. We've been working hard to make your experience even better. That's why API keys now rotate automatically every 90 days, in line with industry best practices. This ensures peace of mind for every team. We hope you love it!'",
+      "expected_output": "Rewrite mode: a before/after table that names the atmospheric opener, the narrated thinking, the vague allusion ('industry best practices'), the stated takeaway and the epilogue, then a short clean note that starts with the change (keys rotate every 90 days), keeps the number exactly, asks for the name of the standard instead of inventing one, and does not add asides, emotion or a closing cheer.",
+      "files": [],
+      "assertions": []
     }
   ]
 }

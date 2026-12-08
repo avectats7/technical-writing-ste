@@ -158,13 +158,15 @@ ASD made STE for a reader who cannot ask a follow-up question: a technician on a
 
 The rules that protect a mechanic from a misread torque value also protect your reader from a misread instruction. Translation tools and other systems also process STE text more reliably.
 
+There is a second reason. Language models add structural habits to technical text: a closing sentence that explains why the content matters, a reference to "best practices" with no name, an opener before the first fact, a cheerful paragraph after the result. Research on AI writing (StoryScope, COLM 2026) shows that these habits live in the structure and survive a word-level edit. Some break an STE rule and the others break this skill's format guidance. `model-habits.md` lists each one with its basis.
+
 ## 9. Sources
 
 - [ASD-STE100 official site](https://www.asd-ste100.org/)
-- [ASD-STE100 — About STE](https://www.asd-ste100.org/about_STE.html)
-- [ASD Europe — Simplified Technical English](https://www.asd-europe.org/standards-specifications/simplified-technical-english/)
-- [Simplified Technical English — Wikipedia](https://en.wikipedia.org/wiki/Simplified_Technical_English)
-- [TechScribe — ASD-STE100 Simplified Technical English](https://www.techscribe.co.uk/techw/asd-simplified-technical-english.htm)
-- [SKYbrary — Simplified Technical English (STE)](https://skybrary.aero/articles/simplified-technical-english-ste)
+- [ASD-STE100: About STE](https://www.asd-ste100.org/about_STE.html)
+- [ASD Europe: Simplified Technical English](https://www.asd-europe.org/standards-specifications/simplified-technical-english/)
+- [Simplified Technical English: Wikipedia](https://en.wikipedia.org/wiki/Simplified_Technical_English)
+- [TechScribe: ASD-STE100 Simplified Technical English](https://www.techscribe.co.uk/techw/asd-simplified-technical-english.htm)
+- [SKYbrary: Simplified Technical English (STE)](https://skybrary.aero/articles/simplified-technical-english-ste)
 
 > The section and rule numbers in this file follow ASD-STE100 Issue 9 (2025-01-15). For certified, aerospace-grade compliance, download the official Issue 9 standard from asd-ste100.org. Then check each word against the real dictionary. This file and this skill are a general clarity tool that uses the rules of STE. They are not a certified STE authoring tool.
